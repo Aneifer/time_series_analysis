@@ -1,31 +1,26 @@
-## Time Series Analysis
+# Time Series Analysis
 
-### Overview
-This repository contains various techniques and approaches for performing time series analysis. It focuses on analyzing and forecasting time-based data, commonly used in fields such as economics, weather prediction, sales forecasting, and more.
+Three notebooks that show how to prepare and forecast time series, using simulated data.
 
-### Contents
-- Data Simulation: Various notebooks that generate time series data
-- Irregular Time Series: Resampling to regular intervals and interpolation
-- Modeling: ARIMA for a single series (sales) and VAR for several related series (temperatures in six cities)
-- Model Selection: Choosing the VAR lag length with rolling forecasts on the training data, so that the test data stays unseen
-- Visualizations: Clear, interactive visualizations using mainly Plotly Express to visualize trends, forecasts, and model results.
+Updated: December 2026
 
-The VAR model with 8 lags forecasts the last 10 months with an average error (RMSE) of 8.2°C. Repeating the values of the previous year would be off by 8.6°C.
+| Notebook | Content |
+|---|---|
+| [Irregular time series](models/irregular_time_series.ipynb) | Converting measurements with varying gaps into a daily series |
+| [ARIMA](models/regular_time_series_sales_forecast_arima.ipynb) | Forecasting a single series: monthly sales |
+| [VAR](models/multivariate_time_series_temperature_forecast_VAR.ipynb) | Forecasting several series together: temperatures in six cities |
+
+## Result of the VAR model
+
+The model with 8 lags forecasts the last 10 months with an average error (RMSE) of 8.2°C. Repeating the values of the previous year would be off by 8.6°C. The number of lags was chosen on the training data only.
 
 ![VAR forecast of the temperatures in six cities](images/var_forecast.png)
 
-
-### Installation
-Clone the repository:
+## Installation
 
 ```bash
 git clone https://github.com/Aneifer/time_series_analysis.git
 cd time_series_analysis
-```
-
-Install the packages and open the notebooks:
-
-```bash
 pip install -r requirements.txt
 jupyter lab models
 ```
