@@ -1,0 +1,7 @@
+jupyterlab
+kaggle
+matplotlib
+numpy
+pandas>=2.2
+plotly
+statsmodels
