@@ -2,8 +2,6 @@
 
 Three notebooks that show how to prepare and forecast time series, using simulated data.
 
-Updated: December 2026
-
 | Notebook | Content |
 |---|---|
 | [Irregular time series](models/irregular_time_series.ipynb) | Converting measurements with varying gaps into a daily series |
